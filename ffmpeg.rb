@@ -35,7 +35,7 @@ class Ffmpeg < Formula
   depends_on "two-lame"
   depends_on "zimg"
 
-  uses_from_os "bzip2"
+  uses_from_macos "bzip2"
   uses_from_macos "libxml2"
   uses_from_macos "zlib"
 
