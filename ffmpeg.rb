@@ -20,7 +20,6 @@ class Ffmpeg < Formula
 
   # Additional custom dependencies
   depends_on "aom"
-  depends_on "fdk-aac"
   depends_on "freetype"
   depends_on "harfbuzz"
   depends_on "jpeg-xl"
@@ -36,7 +35,7 @@ class Ffmpeg < Formula
   depends_on "two-lame"
   depends_on "zimg"
 
-  uses_from_macos "bzip2"
+  uses_from_os "bzip2"
   uses_from_macos "libxml2"
   uses_from_macos "zlib"
 
@@ -82,7 +81,6 @@ class Ffmpeg < Formula
       --enable-openssl
 
       --enable-libaom
-      --enable-libfdk-aac
       --enable-libtwolame
       --enable-librist
       --enable-libsrt
